@@ -1031,3 +1031,11 @@ Diagnóstico por item: 9=4/4, 10=14/19, 11=18/19, 12=16/18, 13=28/31 (resultado 
 - Reteste imediato: **2/2 (100%)**, respostas C/A, separado do diagnóstico; retenção espaçada pendente. Tempo não aferido.
 - Prioridade: vocabulário contextual (bottleneck, constraint, hurdle, shortage etc.). Não reutilizar questões como inéditas.
 - [Texto, questões, correção, reteste e 20 palavras de revisão](qti/QTI10_INGLES_APOSTA_FINAL_II_2026-11-30.md) | [Registro estruturado](qti/QTI10_INGLES_APOSTA_FINAL_II_2026-11-30.json).
+
+### 01/12/2026 — Inglês: QTI-10
+
+- Diagnóstico autoral estilo CESGRANRIO: **8/10 (80%)**. Questões 6 (actual: A→E) e 8 (overlook / fail to notice: A→D).
+- Q8: usuário informou dificuldade em compreender fail to notice na alternativa, não necessariamente overlook.
+- Interpretação, inferência, conectivos, pronomes e condicionais: 8/8; vocabulário: 0/2. Tempo não aferido; sem reteste.
+- Revisar falsos cognatos e vocabulário das alternativas, sobretudo fail to + verbo. Aplicar questões inéditas de equivalência contextual; não reutilizar estas como inéditas.
+- [Relatório](qti/QTI10_INGLES_2026-12-01.md) | [JSON](qti/QTI10_INGLES_2026-12-01.json).
