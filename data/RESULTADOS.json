@@ -14090,6 +14090,67 @@
       ],
       "itensErrados": [],
       "observacao": "Reteste imediato; não somar ao diagnóstico independente."
+    },
+    {
+      "id": "QTI10-INGLES-20261201",
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Língua Inglesa",
+      "tipo": "QTI-10",
+      "titulo": "QTI-10 — Inglês | TRANSPETRO 2026",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 8,
+      "erros": 2,
+      "percentual": 80,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_ESTILO_CESGRANRIO_TRANSPETRO",
+      "tempoTotalSec": null,
+      "sourceFile": "qti/QTI10_INGLES_2026-12-01.json",
+      "reportFile": "qti/QTI10_INGLES_2026-12-01.md",
+      "respostas": [
+        "C",
+        "D",
+        "E",
+        "A",
+        "B",
+        "A",
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "gabarito": [
+        "C",
+        "D",
+        "E",
+        "A",
+        "B",
+        "E",
+        "C",
+        "D",
+        "B",
+        "D"
+      ],
+      "itensErrados": [
+        {
+          "questionId": "QTI10-INGLES-20261201-Q06",
+          "topico": "Falsos cognatos",
+          "respostaEscolhida": "A",
+          "gabarito": "E",
+          "errorType": "VOCABULARIO",
+          "observacao": "Actual = real, não atual; current = atual."
+        },
+        {
+          "questionId": "QTI10-INGLES-20261201-Q08",
+          "topico": "Vocabulário das alternativas",
+          "respostaEscolhida": "A",
+          "gabarito": "D",
+          "errorType": "VOCABULARIO",
+          "observacao": "Usuário associou look a ver/notar; desconhecia fail to notice, não necessariamente overlook. Fail to + verbo = deixar de / não conseguir."
+        }
+      ],
+      "observacao": "8/8 nas questões não classificadas como vocabulário; 0/2 em vocabulário. Q8 dificuldade na alternativa fail to notice, conforme relato do usuário. Sem reteste e sem tempo aferido."
     }
   ],
   "updatedAt": "2026-12-01"
