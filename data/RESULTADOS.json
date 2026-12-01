@@ -13709,7 +13709,98 @@
       "itensErrados": [],
       "tempoTotalSec": null,
       "observacao": "Respostas confirmadas na interface. Reteste imediato, não contabilizar como diagnóstico independente."
+    },
+    {
+      "id": "QTI10-INGLES-APOSTA-FINAL-II-20261130",
+      "data": "2026-11-30",
+      "studyDateLocal": "2026-11-30",
+      "tipo": "QTI-10",
+      "disciplina": "Língua Inglesa",
+      "titulo": "QTI-10 — Aposta Final II Transpetro 2026",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 9,
+      "erros": 1,
+      "percentual": 90,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_ESTILO_CESGRANRIO_TRANSPETRO",
+      "sourceFile": "qti/QTI10_INGLES_APOSTA_FINAL_II_2026-11-30.json",
+      "reportFile": "qti/QTI10_INGLES_APOSTA_FINAL_II_2026-11-30.md",
+      "tempoTotalSec": null,
+      "respostas": [
+        "C",
+        "E",
+        "D",
+        "A",
+        "D",
+        "B",
+        "E",
+        "C",
+        "A",
+        "D"
+      ],
+      "gabarito": [
+        "C",
+        "E",
+        "B",
+        "A",
+        "D",
+        "B",
+        "E",
+        "C",
+        "A",
+        "D"
+      ],
+      "questionIds": [
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q11",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q12",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q13",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q14",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q15",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q16",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q17",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q18",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q19",
+        "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q20"
+      ],
+      "itensErrados": [
+        {
+          "questionId": "QTI10-INGLES-APOSTA-FINAL-II-20261130-Q13",
+          "topico": "Bottlenecks",
+          "respostaEscolhida": "D",
+          "gabarito": "B",
+          "errorType": "VOCABULARIO_CONTEXTUAL",
+          "observacao": "Bottlenecks = gargalos/obstáculos; pistas: not straightforward, several years, further delay. Reteste imediato correto; retenção espaçada pendente."
+        }
+      ],
+      "observacao": "Simulado autoral, sem tempo aferido. Evolução de 80% para 90%; 17/20 acumulado sem retestes. Acertou novas questões sobre capacidade financeira e unless/modais. Reteste 2/2 separado."
+    },
+    {
+      "id": "QTI10-INGLES-APOSTA-FINAL-II-20261130-REPAIR",
+      "data": "2026-11-30",
+      "tipo": "REPAIR",
+      "disciplina": "Língua Inglesa",
+      "titulo": "Reparo imediato — Inglês: bottlenecks e hurdle",
+      "totalQuestoes": 2,
+      "totalValidas": 2,
+      "acertos": 2,
+      "erros": 0,
+      "percentual": 100,
+      "status": "COMPLETED",
+      "sourceFile": "qti/QTI10_INGLES_APOSTA_FINAL_II_2026-11-30.json",
+      "reportFile": "qti/QTI10_INGLES_APOSTA_FINAL_II_2026-11-30.md",
+      "respostas": [
+        "C",
+        "A"
+      ],
+      "gabarito": [
+        "C",
+        "A"
+      ],
+      "itensErrados": [],
+      "tempoTotalSec": null,
+      "observacao": "Respostas observadas na interface. Reteste imediato, não diagnóstico independente."
     }
   ],
-  "updatedAt": "2026-11-27"
+  "updatedAt": "2026-11-30"
 }
