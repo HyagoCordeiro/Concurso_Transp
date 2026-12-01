@@ -1,0 +1,322 @@
+{
+  "id": "QTI10-INGLES-20261201",
+  "data": "2026-12-01",
+  "studyDateLocal": "2026-12-01",
+  "disciplina": "Língua Inglesa",
+  "tipo": "QTI-10",
+  "titulo": "QTI-10 — Inglês | TRANSPETRO 2026",
+  "totalQuestoes": 10,
+  "totalValidas": 10,
+  "acertos": 8,
+  "erros": 2,
+  "percentual": 80,
+  "status": "COMPLETED",
+  "sourceType": "AUTORAL_ESTILO_CESGRANRIO_TRANSPETRO",
+  "tempoTotalSec": null,
+  "sourceFile": "qti/QTI10_INGLES_2026-12-01.json",
+  "reportFile": "qti/QTI10_INGLES_2026-12-01.md",
+  "respostas": [
+    "C",
+    "D",
+    "E",
+    "A",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "D"
+  ],
+  "gabarito": [
+    "C",
+    "D",
+    "E",
+    "A",
+    "B",
+    "E",
+    "C",
+    "D",
+    "B",
+    "D"
+  ],
+  "itensErrados": [
+    {
+      "questionId": "QTI10-INGLES-20261201-Q06",
+      "topico": "Falsos cognatos",
+      "respostaEscolhida": "A",
+      "gabarito": "E",
+      "errorType": "VOCABULARIO",
+      "observacao": "Actual = real, não atual; current = atual."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q08",
+      "topico": "Vocabulário das alternativas",
+      "respostaEscolhida": "A",
+      "gabarito": "D",
+      "errorType": "VOCABULARIO",
+      "observacao": "Usuário associou look a ver/notar; desconhecia fail to notice, não necessariamente overlook. Fail to + verbo = deixar de / não conseguir."
+    }
+  ],
+  "observacao": "8/8 nas questões não classificadas como vocabulário; 0/2 em vocabulário. Q8 dificuldade na alternativa fail to notice, conforme relato do usuário. Sem reteste e sem tempo aferido.",
+  "textos": [
+    {
+      "titulo": "The future of maritime transportation",
+      "paragrafos": [
+        "The maritime shipping industry plays a crucial role in the global economy, transporting goods across international borders. However, increasing environmental concerns have forced companies to reconsider their traditional operating practices.",
+        "Although alternative fuels and electric propulsion systems have gained considerable attention, their widespread adoption remains a challenge. The high costs associated with these technologies may discourage smaller shipping companies from investing in them.",
+        "Meanwhile, digital technologies are transforming the way vessels operate. Artificial intelligence and predictive maintenance systems enable operators to identify potential equipment failures before they occur, thereby reducing operational costs and improving safety.",
+        "Nevertheless, technology alone is unlikely to solve all the industry's problems. Cooperation among governments, shipping companies and regulatory authorities will be essential to achieving a more sustainable and efficient maritime sector."
+      ]
+    },
+    {
+      "titulo": "The hidden costs of artificial intelligence",
+      "paragrafos": [
+        "Artificial intelligence has been widely regarded as a powerful tool for increasing productivity and reducing operational expenses. Businesses across various industries have invested heavily in automated systems, expecting them to deliver immediate benefits.",
+        "However, the actual costs of implementing AI are often underestimated. Besides the initial investment in infrastructure, companies must deal with ongoing expenses related to data management, energy consumption and employee training.",
+        "While automation may replace certain repetitive tasks, it does not necessarily eliminate the need for human workers. Instead, it frequently requires employees to develop new skills and take on more complex responsibilities.",
+        "Furthermore, organizations that rely excessively on automated decision-making may overlook risks that human professionals would otherwise identify. Had companies anticipated these challenges, they might have adopted more balanced implementation strategies.",
+        "Ultimately, the success of artificial intelligence depends not merely on technological capabilities but also on how effectively organizations manage the transition."
+      ]
+    }
+  ],
+  "questoes": [
+    {
+      "questionId": "QTI10-INGLES-20261201-Q01",
+      "numero": 1,
+      "texto": 1,
+      "topico": "Interpretação",
+      "enunciado": "According to the text, the main challenge regarding the adoption of alternative fuels and electric propulsion systems is that",
+      "alternativas": {
+        "A": "governments have prohibited their implementation.",
+        "B": "these technologies are less efficient than traditional systems.",
+        "C": "their implementation may be financially difficult for smaller companies.",
+        "D": "shipping companies are no longer concerned about environmental issues.",
+        "E": "digital technologies have completely replaced alternative fuels."
+      },
+      "resposta": "C",
+      "gabarito": "C",
+      "correct": true,
+      "comentario": "High costs may discourage smaller companies."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q02",
+      "numero": 2,
+      "texto": 1,
+      "topico": "Conectivos",
+      "enunciado": "In 'thereby reducing operational costs and improving safety', thereby can be replaced by",
+      "alternativas": {
+        "A": "nevertheless",
+        "B": "previously",
+        "C": "otherwise",
+        "D": "consequently",
+        "E": "furthermore"
+      },
+      "resposta": "D",
+      "gabarito": "D",
+      "correct": true,
+      "comentario": "Resultado/consequência."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q03",
+      "numero": 3,
+      "texto": 1,
+      "topico": "Referência pronominal",
+      "enunciado": "In 'discourage smaller shipping companies from investing in them', them refers to",
+      "alternativas": {
+        "A": "environmental concerns",
+        "B": "smaller shipping companies",
+        "C": "traditional operating practices",
+        "D": "high costs",
+        "E": "alternative fuels and electric propulsion systems"
+      },
+      "resposta": "E",
+      "gabarito": "E",
+      "correct": true,
+      "comentario": "Them retoma these technologies."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q04",
+      "numero": 4,
+      "texto": 1,
+      "topico": "Inferência",
+      "enunciado": "Based on the last paragraph, it can be inferred that",
+      "alternativas": {
+        "A": "technological advances must be accompanied by coordinated efforts to achieve sustainability.",
+        "B": "governments should prevent shipping companies from adopting new technologies.",
+        "C": "environmental regulations are the only obstacle to maritime development.",
+        "D": "technological innovation alone is sufficient to overcome the industry's challenges.",
+        "E": "cooperation among regulatory authorities has become unnecessary."
+      },
+      "resposta": "A",
+      "gabarito": "A",
+      "correct": true,
+      "comentario": "Technology alone is unlikely to solve all problems."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q05",
+      "numero": 5,
+      "texto": 1,
+      "topico": "Equivalência semântica",
+      "enunciado": "Rewrite: Although alternative fuels and electric propulsion systems have gained considerable attention, their widespread adoption remains a challenge.",
+      "alternativas": {
+        "A": "Since alternative fuels have gained attention, their adoption is no longer a challenge.",
+        "B": "Despite the considerable attention given to alternative fuels and electric propulsion systems, their widespread adoption is still challenging.",
+        "C": "Unless alternative fuels gain attention, their adoption will become easier.",
+        "D": "Alternative fuels have gained attention because their widespread adoption is effortless.",
+        "E": "As soon as alternative fuels gain attention, all adoption challenges will disappear."
+      },
+      "resposta": "B",
+      "gabarito": "B",
+      "correct": true,
+      "comentario": "Although / despite: concessão."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q06",
+      "numero": 6,
+      "texto": 2,
+      "topico": "Falsos cognatos",
+      "enunciado": "In 'the actual costs of implementing AI are often underestimated', actual is closest in meaning to",
+      "alternativas": {
+        "A": "current",
+        "B": "estimated",
+        "C": "temporary",
+        "D": "expected",
+        "E": "real"
+      },
+      "resposta": "A",
+      "gabarito": "E",
+      "correct": false,
+      "comentario": "Actual = real, não atual; current = atual."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q07",
+      "numero": 7,
+      "texto": 2,
+      "topico": "Condicionais",
+      "enunciado": "Rewrite: Had companies anticipated these challenges, they might have adopted more balanced implementation strategies.",
+      "alternativas": {
+        "A": "If companies anticipate these challenges, they will adopt more balanced strategies.",
+        "B": "Unless companies had anticipated these challenges, they would have adopted more balanced strategies.",
+        "C": "If companies had anticipated these challenges, they might have adopted more balanced strategies.",
+        "D": "If companies anticipated these challenges, they would adopt more balanced strategies.",
+        "E": "Because companies anticipated these challenges, they adopted more balanced strategies."
+      },
+      "resposta": "C",
+      "gabarito": "C",
+      "correct": true,
+      "comentario": "Third conditional com inversão de had e omissão de if."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q08",
+      "numero": 8,
+      "texto": 2,
+      "topico": "Vocabulário das alternativas",
+      "enunciado": "In 'may overlook risks that human professionals would otherwise identify', overlook can be replaced by",
+      "alternativas": {
+        "A": "investigate",
+        "B": "overcome",
+        "C": "predict",
+        "D": "fail to notice",
+        "E": "deal with"
+      },
+      "resposta": "A",
+      "gabarito": "D",
+      "correct": false,
+      "comentario": "Usuário associou look a ver/notar; desconhecia fail to notice, não necessariamente overlook. Fail to + verbo = deixar de / não conseguir."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q09",
+      "numero": 9,
+      "texto": 2,
+      "topico": "Conectivos",
+      "enunciado": "The expression 'not merely ... but also' establishes a relationship of",
+      "alternativas": {
+        "A": "opposition",
+        "B": "addition",
+        "C": "consequence",
+        "D": "condition",
+        "E": "purpose"
+      },
+      "resposta": "B",
+      "gabarito": "B",
+      "correct": true,
+      "comentario": "Não apenas... mas também: adição."
+    },
+    {
+      "questionId": "QTI10-INGLES-20261201-Q10",
+      "numero": 10,
+      "texto": 2,
+      "topico": "Compreensão global",
+      "enunciado": "The main purpose of Text II is to",
+      "alternativas": {
+        "A": "argue that artificial intelligence should be abandoned due to its financial costs.",
+        "B": "demonstrate that automation will eventually eliminate the need for human workers.",
+        "C": "claim that companies have overestimated the challenges associated with artificial intelligence.",
+        "D": "emphasize that the successful adoption of artificial intelligence requires more than technological investment.",
+        "E": "encourage organizations to rely entirely on automated decision-making."
+      },
+      "resposta": "D",
+      "gabarito": "D",
+      "correct": true,
+      "comentario": "Adoção bem-sucedida exige mais que investimento tecnológico."
+    }
+  ],
+  "flashcards": [
+    [
+      "Actual",
+      "Real, verdadeiro"
+    ],
+    [
+      "Actually",
+      "Na verdade"
+    ],
+    [
+      "Current",
+      "Atual"
+    ],
+    [
+      "Currently",
+      "Atualmente"
+    ],
+    [
+      "Fail to notice",
+      "Deixar de perceber"
+    ],
+    [
+      "Fail to achieve",
+      "Não conseguir alcançar"
+    ],
+    [
+      "Fail to comply",
+      "Deixar de cumprir"
+    ],
+    [
+      "Overlook",
+      "Não perceber, ignorar"
+    ],
+    [
+      "Underestimate",
+      "Subestimar"
+    ],
+    [
+      "Overestimate",
+      "Superestimar"
+    ]
+  ],
+  "proximaAcao": "Revisar falsos cognatos e vocabulário das alternativas, sobretudo fail to + verbo. Aplicar questões inéditas de equivalência contextual; não reutilizar estas como inéditas.",
+  "antiRepeticao": [
+    "QTI10-INGLES-20261201-Q01",
+    "QTI10-INGLES-20261201-Q02",
+    "QTI10-INGLES-20261201-Q03",
+    "QTI10-INGLES-20261201-Q04",
+    "QTI10-INGLES-20261201-Q05",
+    "QTI10-INGLES-20261201-Q06",
+    "QTI10-INGLES-20261201-Q07",
+    "QTI10-INGLES-20261201-Q08",
+    "QTI10-INGLES-20261201-Q09",
+    "QTI10-INGLES-20261201-Q10"
+  ],
+  "fontes": [
+    "Estratégia Concursos — Aulas 01, 05 e 07; textos e questões autorais (não oficiais)."
+  ]
+}
