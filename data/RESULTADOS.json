@@ -13800,7 +13800,297 @@
       "itensErrados": [],
       "tempoTotalSec": null,
       "observacao": "Respostas observadas na interface. Reteste imediato, não diagnóstico independente."
+    },
+    {
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "status": "COMPLETED",
+      "sourceType": "CESGRANRIO_TRANSPETRO_ADAPTADAS",
+      "sourceFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.json",
+      "reportFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.md",
+      "tempoTotalSec": null,
+      "id": "AUDITORIA-TRANSPETRO-2023-20261201",
+      "tipo": "REVISAO_HISTORICA",
+      "titulo": "Auditoria histórica Transpetro 2023 — D-5",
+      "totalQuestoes": 27,
+      "totalValidas": 27,
+      "acertos": 26,
+      "erros": 1,
+      "percentual": 96.3,
+      "itensErrados": [
+        {
+          "topico": "SONET STS-1 versus STM-1"
+        }
+      ],
+      "observacao": "Resultados agregados; respostas individuais iniciais não disponíveis. Retestes separados. Revisão direcionada, não simulado independente."
+    },
+    {
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "status": "COMPLETED",
+      "sourceType": "CESGRANRIO_TRANSPETRO_ADAPTADAS",
+      "sourceFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.json",
+      "reportFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.md",
+      "tempoTotalSec": null,
+      "id": "AUDITORIA-TRANSPETRO-2018-20261201",
+      "tipo": "REVISAO_HISTORICA",
+      "titulo": "Auditoria histórica Transpetro 2018 — D-5",
+      "totalQuestoes": 33,
+      "totalValidas": 33,
+      "acertos": 31,
+      "erros": 2,
+      "percentual": 93.9,
+      "itensErrados": [
+        {
+          "topico": "Suporte versus integridade de serviço"
+        },
+        {
+          "topico": "ICP-Brasil AC-Raiz"
+        }
+      ],
+      "observacao": "Bruto: 31/35, NFS e CIFS errados e excluídos do indicador direcionado; WiMAX não respondido. Rodadas direcionadas: 5/6,6/6,6/6,6/6,5/6,3/3. Revisão direcionada, não simulado independente."
+    },
+    {
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "status": "COMPLETED",
+      "sourceType": "CESGRANRIO_TRANSPETRO_ADAPTADAS",
+      "sourceFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.json",
+      "reportFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.md",
+      "tempoTotalSec": null,
+      "id": "AUDITORIA-TRANSPETRO-2012-20261201",
+      "tipo": "REVISAO_HISTORICA",
+      "titulo": "Auditoria histórica Transpetro 2012 — D-5",
+      "totalQuestoes": 23,
+      "totalValidas": 23,
+      "acertos": 19,
+      "erros": 4,
+      "percentual": 82.6,
+      "itensErrados": [
+        {
+          "topico": "Árvore multicast compartilhada"
+        },
+        {
+          "topico": "EtherType MPLS"
+        },
+        {
+          "topico": "Espaçamento óptico nm-GHz"
+        },
+        {
+          "topico": "VID VLAN"
+        }
+      ],
+      "respostas": [
+        "B",
+        "A",
+        "E",
+        "A",
+        "E",
+        "B",
+        "D",
+        "B",
+        "A",
+        "C",
+        "A",
+        "E",
+        "B",
+        "D",
+        "A",
+        "A",
+        "B",
+        "D",
+        "A",
+        "E",
+        "C",
+        "B",
+        "D"
+      ],
+      "gabarito": [
+        "B",
+        "D",
+        "C",
+        "A",
+        "E",
+        "B",
+        "D",
+        "B",
+        "E",
+        "C",
+        "A",
+        "E",
+        "B",
+        "D",
+        "A",
+        "C",
+        "B",
+        "D",
+        "A",
+        "E",
+        "C",
+        "B",
+        "D"
+      ],
+      "observacao": "Rodadas: 4/6,4/5,5/6,6/6. Erros corrigidos nos retestes. Revisão direcionada, não simulado independente."
+    },
+    {
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "status": "COMPLETED",
+      "sourceType": "CESGRANRIO_TRANSPETRO_ADAPTADAS",
+      "sourceFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.json",
+      "reportFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.md",
+      "tempoTotalSec": null,
+      "id": "AUDITORIA-2012-20261201-REPAIR-MULTICAST-MPLS",
+      "tipo": "REPAIR",
+      "titulo": "Reparo imediato — Multicast e EtherType MPLS",
+      "totalQuestoes": 4,
+      "totalValidas": 4,
+      "acertos": 4,
+      "erros": 0,
+      "percentual": 100,
+      "respostas": [
+        "C",
+        "A",
+        "E",
+        "B"
+      ],
+      "gabarito": [
+        "C",
+        "A",
+        "E",
+        "B"
+      ],
+      "itensErrados": [],
+      "observacao": "Reteste imediato; não somar ao diagnóstico independente."
+    },
+    {
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "status": "COMPLETED",
+      "sourceType": "CESGRANRIO_TRANSPETRO_ADAPTADAS",
+      "sourceFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.json",
+      "reportFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.md",
+      "tempoTotalSec": null,
+      "id": "AUDITORIA-2012-20261201-REPAIR-WDM-1",
+      "tipo": "REPAIR",
+      "titulo": "Reparo imediato — Espaçamento óptico 1",
+      "totalQuestoes": 2,
+      "totalValidas": 2,
+      "acertos": 1,
+      "erros": 1,
+      "percentual": 50,
+      "respostas": [
+        "E",
+        "E"
+      ],
+      "gabarito": [
+        "C",
+        "E"
+      ],
+      "itensErrados": [
+        {
+          "topico": "Espaçamento óptico 1",
+          "respostaEscolhida": "E",
+          "gabarito": "C"
+        }
+      ],
+      "observacao": "Reteste imediato; não somar ao diagnóstico independente."
+    },
+    {
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "status": "COMPLETED",
+      "sourceType": "CESGRANRIO_TRANSPETRO_ADAPTADAS",
+      "sourceFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.json",
+      "reportFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.md",
+      "tempoTotalSec": null,
+      "id": "AUDITORIA-2012-20261201-REPAIR-WDM-2",
+      "tipo": "REPAIR",
+      "titulo": "Reparo imediato — Espaçamento óptico 2",
+      "totalQuestoes": 2,
+      "totalValidas": 2,
+      "acertos": 2,
+      "erros": 0,
+      "percentual": 100,
+      "respostas": [
+        "D",
+        "B"
+      ],
+      "gabarito": [
+        "D",
+        "B"
+      ],
+      "itensErrados": [],
+      "observacao": "Reteste imediato; não somar ao diagnóstico independente."
+    },
+    {
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "status": "COMPLETED",
+      "sourceType": "CESGRANRIO_TRANSPETRO_ADAPTADAS",
+      "sourceFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.json",
+      "reportFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.md",
+      "tempoTotalSec": null,
+      "id": "AUDITORIA-2012-20261201-REPAIR-VID-1",
+      "tipo": "REPAIR",
+      "titulo": "Reparo imediato — VID 1",
+      "totalQuestoes": 2,
+      "totalValidas": 2,
+      "acertos": 1,
+      "erros": 1,
+      "percentual": 50,
+      "respostas": [
+        "B",
+        "B"
+      ],
+      "gabarito": [
+        "D",
+        "B"
+      ],
+      "itensErrados": [
+        {
+          "topico": "VID 1",
+          "respostaEscolhida": "B",
+          "gabarito": "D"
+        }
+      ],
+      "observacao": "Reteste imediato; não somar ao diagnóstico independente."
+    },
+    {
+      "data": "2026-12-01",
+      "studyDateLocal": "2026-12-01",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "status": "COMPLETED",
+      "sourceType": "CESGRANRIO_TRANSPETRO_ADAPTADAS",
+      "sourceFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.json",
+      "reportFile": "qti/AUDITORIA_HISTORICA_TRANSPETRO_2026-12-01.md",
+      "tempoTotalSec": null,
+      "id": "AUDITORIA-2012-20261201-REPAIR-VID-2",
+      "tipo": "REPAIR",
+      "titulo": "Reparo imediato — VID 2",
+      "totalQuestoes": 2,
+      "totalValidas": 2,
+      "acertos": 2,
+      "erros": 0,
+      "percentual": 100,
+      "respostas": [
+        "A",
+        "D"
+      ],
+      "gabarito": [
+        "A",
+        "D"
+      ],
+      "itensErrados": [],
+      "observacao": "Reteste imediato; não somar ao diagnóstico independente."
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-01"
 }
