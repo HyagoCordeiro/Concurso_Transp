@@ -1022,3 +1022,12 @@ Diagnóstico por item: 9=4/4, 10=14/19, 11=18/19, 12=16/18, 13=28/31 (resultado 
 - Reteste imediato: **2/2 (100%)**, separado do diagnóstico. Retenção espaçada pendente. Tempo não aferido.
 - [Texto, 10 questões, correção e reteste](qti/QTI10_INGLES_APOSTA_FINAL_2026-11-27.md) | [Registro estruturado](qti/QTI10_INGLES_APOSTA_FINAL_2026-11-27.json).
 - Próxima revisão: conectores condicionais, modais e vocabulário em contexto. Não reutilizar as questões como inéditas.
+
+### 30/11/2026 — Inglês: QTI-10 Aposta Final II
+
+- Diagnóstico autoral estilo CESGRANRIO/Transpetro: **9/10 (90%)**, único erro Q13 (bottlenecks: D→B).
+- Evolução em relação a 27/11: 80%→90%, +10 pontos percentuais; acumulado das duas apostas 17/20 (85%), sem retestes.
+- Acertos em novas questões sobre capacidade financeira e equivalência de unless e modais, anteriormente erradas.
+- Reteste imediato: **2/2 (100%)**, respostas C/A, separado do diagnóstico; retenção espaçada pendente. Tempo não aferido.
+- Prioridade: vocabulário contextual (bottleneck, constraint, hurdle, shortage etc.). Não reutilizar questões como inéditas.
+- [Texto, questões, correção, reteste e 20 palavras de revisão](qti/QTI10_INGLES_APOSTA_FINAL_II_2026-11-30.md) | [Registro estruturado](qti/QTI10_INGLES_APOSTA_FINAL_II_2026-11-30.json).
