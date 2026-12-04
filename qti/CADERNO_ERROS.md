@@ -659,11 +659,11 @@ Condicional: Q8 e Q10 corretas; Bayes no misto Q17 e binomial condicional no ava
 |---|---|---|---|
 | 2 | QAM e taxa de código | B→D | Taxa codificada 160 Mbit/s, Rs máximo 25/1,2=20,83 Mbaud, ceil(160/20,83)=8 bits/símbolo, 256-QAM. Q16 correta (57,6 Mbit/s úteis) |
 | 5 | TDM sincronização | D→E | 20×8000×8 + 4×128000 + 8×8000 = 1,856 Mbit/s. **Sem reteste** |
-| 6 | Antena/descasamento | B→D | |Γ|²=1250/16250; Pr=100×(1−|Γ|²)×0,8=73,85 W. Reincidência Q18 |
+| 6 | Antena/descasamento | B→D | \|Γ\|²=1250/16250; Pr=100×(1−\|Γ\|²)×0,8=73,85 W. Reincidência Q18 |
 | 8 | Reúso celular | A→D | 840/12=70; (√(12/7)−1)×100=30,93%. Q20 correta |
 | 11 | Z/polos e zeros | C→E | H(z)=z(z−0,4)/[(z−0,8)(z−0,4)]=z/(z−0,8); h[n]=(0,8)^n u[n]; estável. **Sem reteste** |
 | 12 | Rayleigh | D→B | 80×0,32×(1310/1550)^4≈13,06 dB. Q19 correta |
-| 18 | Potência irradiada | B→A | |Γ|²=2500/18500; P aceita=112,43 W; ×0,9=101,19 W. Escolheu potência aceita, não irradiada. **Reincidente** |
+| 18 | Potência irradiada | B→A | \|Γ\|²=2500/18500; P aceita=112,43 W; ×0,9=101,19 W. Escolheu potência aceita, não irradiada. **Reincidente** |
 
 #### 03/12 — Conhecimentos básicos
 
