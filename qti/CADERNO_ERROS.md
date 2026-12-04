@@ -635,3 +635,45 @@ Não inferir causas individuais não declaradas; registrar alternativa e conceit
 
 **28/11 (sábado):** revisar erros da semana 23–27/11 e pendências anteriores; priorizar os quatro sem reteste acima e reincidências (gume de faca, FSPL, dBi/dBd, PoE, Fresnel/saliência), depois os demais erros, inclusive Português, sinais/sistemas e probabilidade quando constarem dos registros. Retestes novos sem consulta, agrupados, sem duplicações.
 **29/11 (domingo):** simulado solicitado pelo usuário; formato integral sugerido, não definido como obrigatório. Preservar a data oficial anteriormente registrada no repositório (06/12) e as revisões D3.
+
+### 02–03/12/2026 — Reta final: erros e recuperação
+
+02/12: retenção 15/20 (SDH, VLAN, Snell, Poisson, DWDM); avançado 18/20 (condicional e Fourier); misto 20/20. Retestes adicionais informados no balanço posterior: condicional 6/10 e Fourier 2/3, sem auditoria individual. Português 8/10 (referente e portanto/afinal). Inglês pendente concluído em 03/12: 7/10 (since, rather than, finalidade). Preservar erros históricos.
+
+#### 03/12 — Retenção e reteste direcionado
+
+| Origem | Tema | Resposta→gabarito | Correção e status |
+|---|---|---|---|
+| Retenção Q13 | LC | B→D | 100 nH, 100 pF: 50,33 MHz |
+| Retenção Q14 | Eficiência | B→D | (100−20)/100=80%; reteste 3/3 |
+| Reteste Q2 | LC | D→C | 250 nH, 100 pF: 31,85 MHz |
+| Reteste Q3 | LC | B→D | 100 nH, 79,62 MHz: C=40 pF. Usuário reconheceu inversão da proporcionalidade: C aumenta, f diminui. Misto Q15 correto |
+| Reteste Q7 | Condicional binomial | C→B | P(X=2)/P(X≥1)=0,096/0,488=19,67% |
+| Reteste Q9 | Condicional binomial | C→B | P(X=3)/P(X≥2)=0,064/0,352=18,18%; tentativa A posterior à correção não altera resultado |
+
+Condicional: Q8 e Q10 corretas; Bayes no misto Q17 e binomial condicional no avançado Q1 corretas. Evidência de recuperação, não domínio definitivo.
+
+#### 03/12 — QTI-20 avançado, 7 erros
+
+| Q | Tema | Resposta→gabarito | Correção e status |
+|---|---|---|---|
+| 2 | QAM e taxa de código | B→D | Taxa codificada 160 Mbit/s, Rs máximo 25/1,2=20,83 Mbaud, ceil(160/20,83)=8 bits/símbolo, 256-QAM. Q16 correta (57,6 Mbit/s úteis) |
+| 5 | TDM sincronização | D→E | 20×8000×8 + 4×128000 + 8×8000 = 1,856 Mbit/s. **Sem reteste** |
+| 6 | Antena/descasamento | B→D | |Γ|²=1250/16250; Pr=100×(1−|Γ|²)×0,8=73,85 W. Reincidência Q18 |
+| 8 | Reúso celular | A→D | 840/12=70; (√(12/7)−1)×100=30,93%. Q20 correta |
+| 11 | Z/polos e zeros | C→E | H(z)=z(z−0,4)/[(z−0,8)(z−0,4)]=z/(z−0,8); h[n]=(0,8)^n u[n]; estável. **Sem reteste** |
+| 12 | Rayleigh | D→B | 80×0,32×(1310/1550)^4≈13,06 dB. Q19 correta |
+| 18 | Potência irradiada | B→A | |Γ|²=2500/18500; P aceita=112,43 W; ×0,9=101,19 W. Escolheu potência aceita, não irradiada. **Reincidente** |
+
+#### 03/12 — Conhecimentos básicos
+
+- Português Q5 B→A: afinal = justificativa contextual, não consequência; recorrente.
+- Português Q7 E→D: à medida que = proporcionalidade, não condição.
+- Inglês Q2 A→D: since = já que/causa neste contexto, não condição.
+- Inglês Q3 B→E: rather than = instead of/em vez de, não in spite of.
+- Inglês Q4 D→B: in order to = a fim de/finalidade, não consequência.
+- Mesmos três conceitos de Inglês errados na bateria pendente de 02/12.
+
+**Prioridades D−2:** descasamento e potência irradiada, TDM com sincronização, cancelamento em Z, cinco conectores listados. Revisar LC e probabilidade condicional brevemente. Reparos imediatos não apagam erros nem comprovam retenção espaçada. Tempo líquido não aferido.
+
+[Relatório D−4](RESULTADOS_DIA_2026-12-02.md) | [Relatório D−3](RESULTADOS_DIA_2026-12-03.md).
