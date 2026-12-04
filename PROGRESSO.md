@@ -1039,3 +1039,27 @@ Diagnóstico por item: 9=4/4, 10=14/19, 11=18/19, 12=16/18, 13=28/31 (resultado 
 - Interpretação, inferência, conectivos, pronomes e condicionais: 8/8; vocabulário: 0/2. Tempo não aferido; sem reteste.
 - Revisar falsos cognatos e vocabulário das alternativas, sobretudo fail to + verbo. Aplicar questões inéditas de equivalência contextual; não reutilizar estas como inéditas.
 - [Relatório](qti/QTI10_INGLES_2026-12-01.md) | [JSON](qti/QTI10_INGLES_2026-12-01.json).
+
+### 02–03/12/2026 — Reta final D−4 e D−3
+
+| Sessão | 02/12 | 03/12 |
+|---|---:|---:|
+| Retenção de fórmulas | 15/20 | 18/20 |
+| Reteste direcionado | 9/10 | 6/10 |
+| Reforço adicional | 2/2 | — |
+| QTI-20 misto | 20/20 | 20/20 |
+| QTI-20 avançado | 18/20 | 13/20 |
+| Português | 8/10 | 8/10 |
+| Inglês | iniciado, concluído em 03/12 | 7/10 pendente + 7/10 do dia |
+| Retestes extras condicional/Fourier | 8/13 | — |
+| **Total consolidável** | **80/95 (84,21%)** | **79/100 (79%)** |
+
+02/12: subtotal técnico inicial 64/72 (88,89%), já incluído acima. Retestes extras recuperados do balanço posterior, sem conferência individual; exercícios informais não quantificados. 03/12: específicos 57/70 (81,43%); sem o Inglês pendente, 72/90 (80%). Revisão teórica dos 13 itens realizada. Tempo líquido não aferido. Acertos em retestes não são evidência de desempenho independente. Não duplicar sessões ou subtotais.
+
+**Evidências:** 40/40 nos mistos dos dois dias; avançado 90%→65%, com questões mais elaboradas. Em 03/12, acertos posteriores em LC, eficiência simples, Bayes, binomial condicional, modulação com código, Rayleigh e reúso; ainda requer retenção espaçada. Descasamento reincidente (Q6/Q18), TDM sincronização e Z cancelamento ainda pendentes. Português: afinal e à medida que; Inglês: since, rather than, in order to, repetidos nas duas baterias. Não projetar nota da prova com base direta nos simulados autorais/adaptados.
+
+**D−2 (04/12):** reduzir a carga, revisar os pontos pendentes e evitar conteúdo novo; preservar descanso. Prova-alvo registrada: 06/12/2026.
+
+- [Relatório D−4](qti/RESULTADOS_DIA_2026-12-02.md)
+- [Relatório D−3, respostas e gabaritos](qti/RESULTADOS_DIA_2026-12-03.md)
+- [Caderno de erros](qti/CADERNO_ERROS.md) e [resultados estruturados](data/RESULTADOS.json).
