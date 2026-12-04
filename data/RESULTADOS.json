@@ -14151,7 +14151,635 @@
         }
       ],
       "observacao": "8/8 nas questões não classificadas como vocabulário; 0/2 em vocabulário. Q8 dificuldade na alternativa fail to notice, conforme relato do usuário. Sem reteste e sem tempo aferido."
+    },
+    {
+      "id": "RETENCAO20-20261202",
+      "data": "2026-12-02",
+      "studyDateLocal": "2026-12-02",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "QTI-20",
+      "titulo": "Retenção de fórmulas D−4",
+      "totalQuestoes": 20,
+      "totalValidas": 20,
+      "acertos": 15,
+      "erros": 5,
+      "percentual": 75,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-02.md",
+      "itensErrados": [
+        {
+          "questionId": "8",
+          "topico": "SDH"
+        },
+        {
+          "questionId": "10",
+          "topico": "VLAN"
+        },
+        {
+          "questionId": "12",
+          "topico": "Snell"
+        },
+        {
+          "questionId": "18",
+          "topico": "Poisson"
+        },
+        {
+          "questionId": "20",
+          "topico": "DWDM"
+        }
+      ],
+      "observacao": "Histórico recuperado; sem vetor completo."
+    },
+    {
+      "id": "RETESTE10-20261202",
+      "data": "2026-12-02",
+      "studyDateLocal": "2026-12-02",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "RETESTE",
+      "titulo": "Reteste direcionado D−4",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 9,
+      "erros": 1,
+      "percentual": 90,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-02.md",
+      "itensErrados": [],
+      "observacao": "Resultado recuperado; não diagnóstico independente."
+    },
+    {
+      "id": "REFORCO2-20261202",
+      "data": "2026-12-02",
+      "studyDateLocal": "2026-12-02",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "REPAIR",
+      "titulo": "Reforço adicional D−4",
+      "totalQuestoes": 2,
+      "totalValidas": 2,
+      "acertos": 2,
+      "erros": 0,
+      "percentual": 100,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-02.md",
+      "itensErrados": [],
+      "observacao": "Reteste."
+    },
+    {
+      "id": "QTI20-MISTO-20261202",
+      "data": "2026-12-02",
+      "studyDateLocal": "2026-12-02",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "QTI-20",
+      "titulo": "QTI-20 misto D−4",
+      "totalQuestoes": 20,
+      "totalValidas": 20,
+      "acertos": 20,
+      "erros": 0,
+      "percentual": 100,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-02.md",
+      "itensErrados": [],
+      "observacao": "Histórico recuperado."
+    },
+    {
+      "id": "QTI20-AVANCADO-20261202",
+      "data": "2026-12-02",
+      "studyDateLocal": "2026-12-02",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "QTI-20",
+      "titulo": "QTI-20 avançado D−4",
+      "totalQuestoes": 20,
+      "totalValidas": 20,
+      "acertos": 18,
+      "erros": 2,
+      "percentual": 90,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-02.md",
+      "itensErrados": [
+        {
+          "questionId": "?",
+          "topico": "Probabilidade condicional"
+        },
+        {
+          "questionId": "?",
+          "topico": "Fourier"
+        }
+      ],
+      "observacao": "Histórico recuperado."
+    },
+    {
+      "id": "QTI10-PORTUGUES-20261202",
+      "data": "2026-12-02",
+      "studyDateLocal": "2026-12-02",
+      "disciplina": "Língua Portuguesa",
+      "tipo": "QTI-10",
+      "titulo": "Português D−4",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 8,
+      "erros": 2,
+      "percentual": 80,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-02.md",
+      "itensErrados": [
+        {
+          "questionId": "?",
+          "topico": "Referente textual"
+        },
+        {
+          "questionId": "?",
+          "topico": "Portanto/afinal"
+        }
+      ],
+      "observacao": "Histórico recuperado."
+    },
+    {
+      "id": "RETESTE-CONDICIONAL-20261202",
+      "data": "2026-12-02",
+      "studyDateLocal": "2026-12-02",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "RETESTE",
+      "titulo": "Probabilidade condicional — retestes extras D−4",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 6,
+      "erros": 4,
+      "percentual": 60,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-02.md",
+      "itensErrados": [],
+      "observacao": "Subtotal informado no balanço posterior, sem auditoria individual; não diagnóstico independente."
+    },
+    {
+      "id": "RETESTE-FOURIER-20261202",
+      "data": "2026-12-02",
+      "studyDateLocal": "2026-12-02",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "RETESTE",
+      "titulo": "Fourier — retestes extras D−4",
+      "totalQuestoes": 3,
+      "totalValidas": 3,
+      "acertos": 2,
+      "erros": 1,
+      "percentual": 66.67,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-02.md",
+      "itensErrados": [],
+      "observacao": "Subtotal informado no balanço posterior, sem auditoria individual; não diagnóstico independente."
+    },
+    {
+      "id": "QTI10-INGLES-PENDENTE-20261203",
+      "data": "2026-12-03",
+      "studyDateLocal": "2026-12-03",
+      "disciplina": "Língua Inglesa",
+      "tipo": "QTI-10",
+      "titulo": "Inglês iniciado em 02/12 e concluído em 03/12",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 7,
+      "erros": 3,
+      "percentual": 70,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-03.md",
+      "itensErrados": [
+        {
+          "questionId": "?",
+          "topico": "Since"
+        },
+        {
+          "questionId": "?",
+          "topico": "Rather than"
+        },
+        {
+          "questionId": "?",
+          "topico": "To improve / in order to improve"
+        }
+      ],
+      "observacao": "Contabilizado exclusivamente na data de conclusão; histórico recuperado."
+    },
+    {
+      "id": "RETENCAO20-20261203",
+      "data": "2026-12-03",
+      "studyDateLocal": "2026-12-03",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "QTI-20",
+      "titulo": "Retenção de fórmulas D−3",
+      "totalQuestoes": 20,
+      "totalValidas": 20,
+      "acertos": 18,
+      "erros": 2,
+      "percentual": 90,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-03.md",
+      "itensErrados": [
+        {
+          "questionId": "13",
+          "topico": "Ressonância LC",
+          "respostaEscolhida": "B",
+          "gabarito": "D",
+          "observacao": "50,33 MHz"
+        },
+        {
+          "questionId": "14",
+          "topico": "Eficiência de radiação",
+          "respostaEscolhida": "B",
+          "gabarito": "D",
+          "observacao": "80%"
+        }
+      ],
+      "observacao": "Sem vetor completo recuperado."
+    },
+    {
+      "id": "RETESTE10-20261203",
+      "data": "2026-12-03",
+      "studyDateLocal": "2026-12-03",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "RETESTE",
+      "titulo": "Reteste direcionado D−3",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 6,
+      "erros": 4,
+      "percentual": 60,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-03.md",
+      "respostas": [
+        "D",
+        "D",
+        "B",
+        "D",
+        "D",
+        "A",
+        "C",
+        "D",
+        "C",
+        "D"
+      ],
+      "gabarito": [
+        "D",
+        "C",
+        "D",
+        "D",
+        "D",
+        "A",
+        "B",
+        "D",
+        "B",
+        "D"
+      ],
+      "itensErrados": [
+        {
+          "questionId": "2",
+          "topico": "LC",
+          "respostaEscolhida": "D",
+          "gabarito": "C",
+          "observacao": "31,85 MHz"
+        },
+        {
+          "questionId": "3",
+          "topico": "LC",
+          "respostaEscolhida": "B",
+          "gabarito": "D",
+          "observacao": "40 pF; usuário reconheceu proporcionalidade inversa"
+        },
+        {
+          "questionId": "7",
+          "topico": "Binomial condicional",
+          "respostaEscolhida": "C",
+          "gabarito": "B",
+          "observacao": "19,67%"
+        },
+        {
+          "questionId": "9",
+          "topico": "Binomial condicional",
+          "respostaEscolhida": "C",
+          "gabarito": "B",
+          "observacao": "18,18%"
+        }
+      ],
+      "observacao": "LC 1/3, antenas 3/3, condicional 2/4. Q9 tentativa posterior A não altera resposta original."
+    },
+    {
+      "id": "QTI20-MISTO-20261203",
+      "data": "2026-12-03",
+      "studyDateLocal": "2026-12-03",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "QTI-20",
+      "titulo": "QTI-20 misto D−3",
+      "totalQuestoes": 20,
+      "totalValidas": 20,
+      "acertos": 20,
+      "erros": 0,
+      "percentual": 100,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-03.md",
+      "respostas": [
+        "D",
+        "B",
+        "E",
+        "A",
+        "C",
+        "D",
+        "B",
+        "C",
+        "E",
+        "D",
+        "E",
+        "A",
+        "C",
+        "A",
+        "D",
+        "B",
+        "D",
+        "C",
+        "E",
+        "A"
+      ],
+      "gabarito": [
+        "D",
+        "B",
+        "E",
+        "A",
+        "C",
+        "D",
+        "B",
+        "C",
+        "E",
+        "D",
+        "E",
+        "A",
+        "C",
+        "A",
+        "D",
+        "B",
+        "D",
+        "C",
+        "E",
+        "A"
+      ],
+      "itensErrados": [],
+      "observacao": "Segundo misto consecutivo 100%; não é previsão de nota."
+    },
+    {
+      "id": "QTI20-AVANCADO-20261203",
+      "data": "2026-12-03",
+      "studyDateLocal": "2026-12-03",
+      "disciplina": "Conhecimentos Específicos — Telecomunicações",
+      "tipo": "QTI-20",
+      "titulo": "QTI-20 avançado D−3",
+      "totalQuestoes": 20,
+      "totalValidas": 20,
+      "acertos": 13,
+      "erros": 7,
+      "percentual": 65,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-03.md",
+      "respostas": [
+        "C",
+        "B",
+        "A",
+        "B",
+        "D",
+        "B",
+        "C",
+        "A",
+        "C",
+        "A",
+        "C",
+        "D",
+        "E",
+        "C",
+        "B",
+        "C",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "gabarito": [
+        "C",
+        "D",
+        "A",
+        "B",
+        "E",
+        "D",
+        "C",
+        "D",
+        "C",
+        "A",
+        "E",
+        "B",
+        "E",
+        "C",
+        "B",
+        "C",
+        "A",
+        "A",
+        "C",
+        "D"
+      ],
+      "itensErrados": [
+        {
+          "questionId": "2",
+          "topico": "QAM com taxa de código",
+          "respostaEscolhida": "B",
+          "gabarito": "D",
+          "observacao": "256-QAM; reparo Q16"
+        },
+        {
+          "questionId": "5",
+          "topico": "TDM sincronização",
+          "respostaEscolhida": "D",
+          "gabarito": "E",
+          "observacao": "1,856 Mbit/s; sem reteste"
+        },
+        {
+          "questionId": "6",
+          "topico": "Descasamento",
+          "respostaEscolhida": "B",
+          "gabarito": "D",
+          "observacao": "73,85 W"
+        },
+        {
+          "questionId": "8",
+          "topico": "Reúso celular",
+          "respostaEscolhida": "A",
+          "gabarito": "D",
+          "observacao": "70 canais, +30,93%; reparo Q20"
+        },
+        {
+          "questionId": "11",
+          "topico": "Z cancelamento",
+          "respostaEscolhida": "C",
+          "gabarito": "E",
+          "observacao": "(0,8)^n u[n], estável; sem reteste"
+        },
+        {
+          "questionId": "12",
+          "topico": "Rayleigh",
+          "respostaEscolhida": "D",
+          "gabarito": "B",
+          "observacao": "13,06 dB; reparo Q19"
+        },
+        {
+          "questionId": "18",
+          "topico": "Descasamento",
+          "respostaEscolhida": "B",
+          "gabarito": "A",
+          "observacao": "101,19 W; escolheu potência aceita 112,43 W"
+        }
+      ],
+      "observacao": "Reparos no próprio simulado Q16, Q19, Q20. Não contabilizar separadamente."
+    },
+    {
+      "id": "QTI10-PORTUGUES-20261203",
+      "data": "2026-12-03",
+      "studyDateLocal": "2026-12-03",
+      "disciplina": "Língua Portuguesa",
+      "tipo": "QTI-10",
+      "titulo": "Português D−3 — O preço da eficiência",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 8,
+      "erros": 2,
+      "percentual": 80,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-03.md",
+      "respostas": [
+        "D",
+        "B",
+        "E",
+        "D",
+        "B",
+        "C",
+        "E",
+        "A",
+        "E",
+        "B"
+      ],
+      "gabarito": [
+        "D",
+        "B",
+        "E",
+        "D",
+        "A",
+        "C",
+        "D",
+        "A",
+        "E",
+        "B"
+      ],
+      "itensErrados": [
+        {
+          "questionId": "5",
+          "topico": "Afinal",
+          "respostaEscolhida": "B",
+          "gabarito": "A",
+          "observacao": "Justificativa no contexto"
+        },
+        {
+          "questionId": "7",
+          "topico": "À medida que",
+          "respostaEscolhida": "E",
+          "gabarito": "D",
+          "observacao": "Proporcionalidade"
+        }
+      ],
+      "observacao": "Texto autoral."
+    },
+    {
+      "id": "QTI10-INGLES-20261203",
+      "data": "2026-12-03",
+      "studyDateLocal": "2026-12-03",
+      "disciplina": "Língua Inglesa",
+      "tipo": "QTI-10",
+      "titulo": "Inglês D−3 — The digital transformation of oil pipelines",
+      "totalQuestoes": 10,
+      "totalValidas": 10,
+      "acertos": 7,
+      "erros": 3,
+      "percentual": 70,
+      "status": "COMPLETED",
+      "sourceType": "AUTORAL_OU_ADAPTADA_ESTILO_CESGRANRIO",
+      "tempoTotalSec": null,
+      "reportFile": "qti/RESULTADOS_DIA_2026-12-03.md",
+      "respostas": [
+        "C",
+        "A",
+        "B",
+        "D",
+        "C",
+        "A",
+        "D",
+        "B",
+        "E",
+        "A"
+      ],
+      "gabarito": [
+        "C",
+        "D",
+        "E",
+        "B",
+        "C",
+        "A",
+        "D",
+        "B",
+        "E",
+        "A"
+      ],
+      "itensErrados": [
+        {
+          "questionId": "2",
+          "topico": "Since",
+          "respostaEscolhida": "A",
+          "gabarito": "D",
+          "observacao": "Cause"
+        },
+        {
+          "questionId": "3",
+          "topico": "Rather than",
+          "respostaEscolhida": "B",
+          "gabarito": "E",
+          "observacao": "Instead of"
+        },
+        {
+          "questionId": "4",
+          "topico": "In order to",
+          "respostaEscolhida": "D",
+          "gabarito": "B",
+          "observacao": "Purpose"
+        }
+      ],
+      "observacao": "Texto autoral; mesmos três tipos de erro que na bateria pendente."
     }
   ],
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-03"
 }
