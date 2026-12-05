@@ -1,6 +1,6 @@
 # Caderno de erros — CESGRANRIO / Transpetro Telecom
 
-**Atualização:** 27/11/2026. Este é o registro **permanente e prioritário** para revisar erros. Sempre acrescentar erros dos novos blocos, sem apagar o histórico; depois do reforço imediato, manter o erro para reteste espaçado. **Uma questão corrigida imediatamente não significa domínio consolidado.**
+**Atualização:** 04/12/2026. Este é o registro **permanente e prioritário** para revisar erros. Sempre acrescentar erros dos novos blocos, sem apagar o histórico; depois do reforço imediato, manter o erro para reteste espaçado. **Uma questão corrigida imediatamente não significa domínio consolidado.**
 
 ## 15/11/2026 — Simulado integral autoral de 70 questões
 
@@ -677,3 +677,36 @@ Condicional: Q8 e Q10 corretas; Bayes no misto Q17 e binomial condicional no ava
 **Prioridades D−2:** descasamento e potência irradiada, TDM com sincronização, cancelamento em Z, cinco conectores listados. Revisar LC e probabilidade condicional brevemente. Reparos imediatos não apagam erros nem comprovam retenção espaçada. Tempo líquido não aferido.
 
 [Relatório D−4](RESULTADOS_DIA_2026-12-02.md) | [Relatório D−3](RESULTADOS_DIA_2026-12-03.md).
+
+### 04/12/2026 — D−2: 22 erros em 115 questões
+
+Relatório: [Resultados D−2](RESULTADOS_DIA_2026-12-04.md). 93/115 (80,87%); técnicos 68/85; básicos 25/30. Preservar erros mesmo quando corrigidos. Não presumir processo mental não declarado; quando a alternativa coincide com resultado intermediário, registrar essa coincidência.
+
+| Bateria / Q | Tema | Resposta→gabarito | Correção / evidência posterior |
+|---|---|---|---|
+| Reteste Q1 | Descasamento | B→C | 90 W irradiados; houve auxílio de fórmula |
+| Reteste Q2 | Descasamento | E→D | 96 W irradiados; aplicar reflexão e eficiência |
+| Reteste Q4 | Descasamento | C→B | 112 W irradiados; não confundir com 140 W aceitos |
+| Reteste Q11 | QAM/código | A→E | 120 Mbit/s úteis; incluir roll-off e código |
+| Reteste Q12 | QAM/código | D→C | 144 Mbit/s codificados ×5/6=120 úteis; Q13 correta com fórmula, Q18 correta sem fórmula |
+| Reteste Q17 | Descasamento | C→E | Reflexão 40%, 180 W aceitos ×0,8=144 W irradiados |
+| Reteste Q20 | Descasamento | C→B | 160 W aceitos ×0,9=144 W irradiados |
+| Reforço Q4 | Potência não irradiada | C→E | 260−204=56 W (20 refletidos + 36 internos); Q5 correta, 160 W não irradiados |
+| Fórmulas Q11 | Amortecimento | C→A | ωn=2√5, ζ=3/(2√5); fator 2; Q12 correta |
+| Fórmulas Q17 | Eb/N0 | E→A | C/N+10log10(B/Rb)=12 dB; Q18 correta, avançado Q1 correto |
+| Misto Q6 | RSTP | A→C | SW3: custo via SW2=8, direto=19; porta direta Alternate/Discarding. Q14 desempate por menor Bridge ID correto |
+| Misto Q16 | Abertura numérica | B→E | AN=√(2,25−1,44)=0,9; θa=64,16° |
+| Misto Q17 | Ângulo de aceitação | E→C | AN=√0,31≈0,557; no ar seno θa=AN; Q18 correta; avançado Q8 correto |
+| Avançado Q9 | TCP Reno | C→D | 3 ACKs duplicados: fast retransmit/recovery; ssthresh e cwnd final 12 MSS. Timeout reinicia cwnd=1 MSS. Q10 correta |
+| Avançado Q11 | Horizonte rádio | C→E | Somar √(2Re ht)+√(2Re hr)=61,66 km. Q12 inversa correta, 25 m |
+| Avançado Q13 | QAM/SDH | B→C | 800 Mbit/s codificados ×4/5=640 úteis; 640−622,08=17,92 Mbit/s; Q14 correta |
+| Avançado Q19 | Enlace óptico | E→C | Atenuação 80 km, dispersão 20 km; menor limite define distância e fator; Q20 correta, atenuação 40 km |
+| Português Q6 | Afinal | C→D | Justificativa/explicação contextual; Q8 correta; reincidente |
+| Português Q7 | À medida que | B→E | Proporcionalidade; equivalente a à proporção que; Q8 correta; reincidente |
+| Português Q11 | Regência | E→B | Aspirar ao cargo; informar algo a alguém ou alguém de algo; Q15 correta em regência geral |
+| Inglês Q13 | In order to | E→D | So as to, a fim de, finalidade (purpose) |
+| Inglês Q14 | So as to | D→A | Purpose, não condition; Q15 correta em distinção de finalidade, condição e causa |
+
+**Retenção posterior:** descasamento 4/5 no reforço e 3/3 nas baterias subsequentes (fórmulas Q20, misto Q19, avançado Q15). TDM sincronização e Z cancelamento, pendentes do dia anterior, acertados hoje. LC, Rayleigh, reúso, probabilidade condicional, since e rather than com novos acertos. Não confundir reparo imediato com retenção espaçada; manter prioridade em QAM com código, interpretação do objetivo do cálculo e conectores de finalidade.
+
+**Revisão D−1:** anotar descasamento/EIRP, taxa útil e código, AN/ângulo crítico, horizonte rádio, Eb/N0, amortecimento, RSTP, TCP Reno, menor limite de enlace óptico, afinal/à medida que/regência e in order to/so as to/so that. 1h55 planejadas para 05/12, sem novos assuntos ou bateria extensa. Prova 06/12. Tempo líquido de hoje não aferido.
