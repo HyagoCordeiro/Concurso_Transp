@@ -1063,3 +1063,25 @@ Diagnóstico por item: 9=4/4, 10=14/19, 11=18/19, 12=16/18, 13=28/31 (resultado 
 - [Relatório D−4](qti/RESULTADOS_DIA_2026-12-02.md)
 - [Relatório D−3, respostas e gabaritos](qti/RESULTADOS_DIA_2026-12-03.md)
 - [Caderno de erros](qti/CADERNO_ERROS.md) e [resultados estruturados](data/RESULTADOS.json).
+
+### 04/12/2026 — D−2: encerramento da preparação intensiva
+
+| Bateria | Acertos | Aproveitamento |
+|---|---:|---:|
+| Reteste direcionado | 13/20 | 65% |
+| Reforço de descasamento | 4/5 | 80% |
+| Retenção de fórmulas | 18/20 | 90% |
+| Misto | 17/20 | 85% |
+| Avançado | 16/20 | 80% |
+| Português | 12/15 | 80% |
+| Inglês | 13/15 | 86,67% |
+| **Total** | **93/115** | **80,87%** |
+
+Específicos 68/85 (80%); básicos 25/30 (83,33%). Interpretação textual 11/11 (5 PT e 6 EN); vocabulário/referência EN 4/4. Três baterias técnicas principais 51/60 (85%); excluindo nove retestes dirigidos (oito acertos e um erro), 43/51 (84,31%), ainda com efeito da familiaridade com temas. Tempo líquido não aferido. Total consolidado D−4 a D−2: 252/310 (81,29%), D−4 parcialmente recuperado, não auditado individualmente. Não duplicar os retestes.
+
+**Evolução:** fórmulas 75→90→90%; misto 100→100→85%; avançado 90→65→80%; PT 80→80→80%; EN 70→86,67% (baterias recentes). Descasamento 3/8 no reteste inicial → 4/5 no reforço → 3/3 em questões posteriores de fórmulas Q20, misto Q19 e avançado Q15, incluindo EIRP. QAM com código ainda reincidente no avançado Q13, reparado Q14. TDM, Z cancelamento, Rayleigh, reúso, LC e probabilidade condicional com novos acertos. RSTP, abertura numérica, amortecimento, Eb/N0, TCP Reno, horizonte rádio e dimensionamento óptico com reparos posteriores. Português: afinal e à medida que reincidentes, regência; inglês: since/rather than recuperados, finalidade reincidente. Todos os 22 erros preservados no caderno. Regulação pouco retestada.
+
+**Plano D−1 (05/12; planejado, não executado):** 45 min anotações prioritárias + 30 min pegadinhas técnicas + 20 min Português + 20 min Inglês = 1h55. Sem conteúdo novo nem simulado extenso; preservar sono e descanso. Prova-alvo 06/12/2026. Estimativa pedagógica discutida (~42/50 específicos, 57–60/70 geral) não é previsão validada e não deve ser tratada como resultado.
+
+- [Relatório completo, 115 respostas e gabaritos, evolução e revisão D−1](qti/RESULTADOS_DIA_2026-12-04.md)
+- [Caderno de erros](qti/CADERNO_ERROS.md) | [Resultados estruturados](data/RESULTADOS.json).
